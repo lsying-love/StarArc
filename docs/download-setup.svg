@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="158" viewBox="0 0 560 158" role="img" aria-labelledby="title">
+  <title id="title">下载 Windows x64 安装版 · EXE · 6.64 MiB</title>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="1" y2="0">
+      <stop stop-color="#073faa"/><stop offset=".52" stop-color="#075ee5"/><stop offset="1" stop-color="#299dff"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".15" y2="1">
+      <stop stop-color="#f6ffff"/><stop offset="1" stop-color="#81c8ff"/>
+    </linearGradient>
+    <linearGradient id="face" x2="1" y2=".7">
+      <stop stop-color="#bdf1ff"/><stop offset="1" stop-color="#55a9ff"/>
+    </linearGradient>
+    <clipPath id="bounds"><rect width="560" height="158" rx="30"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="560" height="158" fill="url(#sky)"/>
+    <g stroke="#a9e7ff" fill="none">
+      <path opacity=".34" d="M331 184Q397 19 603 -7"/>
+      <path opacity=".22" d="M376 176Q434 49 612 16"/>
+      <path opacity=".18" d="M-22 142Q112 111 122 -14"/>
+    </g>
+    <circle cx="416" cy="69" r="5" fill="#c6f6ff"/>
+    <path fill="#fff" d="M471 19q1 11 12 12-11 1-12 12-1-11-12-12 11-1 12-12"/>
+    <g transform="translate(29 30)">
+      <path fill="#082f92" opacity=".32" d="M7 39l49-25 48 25v47l-48 24L7 86z"/>
+      <path fill="url(#glass)" d="M7 27L56 3l48 24-48 25z"/>
+      <path fill="url(#face)" d="M7 27l49 25v48L7 75z"/>
+      <path fill="#61acff" d="M56 52l48-25v48l-48 25z"/>
+      <path fill="#fff" d="M26 18l12-6 48 24v19l-12 6V42z"/>
+      <path stroke="#fff" opacity=".88" stroke-width="2" fill="none" stroke-linejoin="round" d="M7 27L56 3l48 24v48l-48 25L7 75zM7 27l49 25 48-25M56 52v48"/>
+      <path d="M32 51v21m-8-12 8 12 8-4" stroke="#075fd7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+    <g font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+      <text x="159" y="74" fill="#fff" font-size="38" font-weight="700">下载安装版</text>
+      <text x="161" y="112" fill="#e2f3ff" font-size="23" font-weight="500">EXE &#160; · &#160; 6.64 MiB</text>
+    </g>
+    <circle cx="494" cy="79" r="31" fill="#fff"/>
+    <path d="M494 64v24m-10-10 10 10 10-10m-22 17h24" stroke="#086ce4" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

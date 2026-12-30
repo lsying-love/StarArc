@@ -5,12 +5,12 @@ const { _electron: electron } = require('playwright-core');
 const assert = require('node:assert/strict');
 const path = require('node:path');
 const fs = require('node:fs');
-const { homepage } = require('../package.json');
+const { homepage, version } = require('../package.json');
 const live = process.argv.includes('--live');
 const dir = path.resolve('.tmp');
 fs.mkdirSync(dir, {recursive:true});
 const profile = fs.mkdtempSync(path.join(dir, 'test-'));
-const executablePath = path.resolve('dist/StarArc-win32-x64/StarArc.exe');
+const executablePath = path.resolve('dist/release-v' + version + '/StarArc-win32-x64/StarArc.exe');
 const errors = [];
 let app, page;
 const size = async (w, h) => app.evaluate(({ BrowserWindow }, dims) =>

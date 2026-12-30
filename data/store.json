@@ -1,0 +1,822 @@
+[
+  {
+    "fullName": "microsoft/PowerToys",
+    "name": "PowerToys",
+    "zh": "自由划分窗口布局，批量重命名文件或提取屏幕文字。",
+    "description": "Arrange windows, rename batches of files and extract text from the screen.",
+    "category": "系统工具",
+    "topics": [
+      "分屏",
+      "窗口管理",
+      "重命名",
+      "取色",
+      "OCR"
+    ],
+    "language": "C",
+    "stars": 143225,
+    "forks": 8812,
+    "updatedAt": "2026-12-29T17:18:20Z",
+    "fetchedAt": "2026-12-29T17:28:19.198Z",
+    "icon": "assets/apps/powertoys.png",
+    "iconSource": "https://raw.githubusercontent.com/microsoft/PowerToys/2497df127931d6b9a668f0107304669b0e257580/doc/images/icons/PowerToys%20icon/PNG/PowerToysAppList.targetsize-256.png",
+    "license": "MIT",
+    "licenseSource": "https://github.com/microsoft/PowerToys/blob/997649d1a9a3b01f0bad83d4f06e0de38f2cd53b/LICENSE",
+    "releaseSource": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3622",
+    "windowsAsset": "PowerToysSetup-0.103.3622.0-x64.exe",
+    "alternatives": [
+      {
+        "name": "DisplayFusion",
+        "scenario": "多窗口布局",
+        "reason": "用 FancyZones 自定义分区，拖放窗口就能对齐。",
+        "limit": "适合窗口分区，多屏任务栏和壁纸管理需另选工具。"
+      }
+    ]
+  },
+  {
+    "fullName": "localsend/localsend",
+    "name": "LocalSend",
+    "zh": "在同一局域网内跨设备发送文件、文件夹和文字。",
+    "description": "Send files, folders and text directly between devices on a local network.",
+    "category": "效率办公",
+    "topics": [
+      "文件传输",
+      "跨平台",
+      "局域网",
+      "共享"
+    ],
+    "language": "Dart",
+    "stars": 107178,
+    "forks": 6323,
+    "updatedAt": "2026-12-29T17:22:15Z",
+    "fetchedAt": "2026-12-29T17:28:19.198Z",
+    "icon": "assets/apps/localsend.png",
+    "iconSource": "https://raw.githubusercontent.com/localsend/localsend/0ec50e5829e8cdb3e8b53379b25edccbdb42f47d/app/assets/img/logo-256.png",
+    "license": "Apache-2.0",
+    "licenseSource": "https://github.com/localsend/localsend/blob/0ec50e5829e8cdb3e8b53379b25edccbdb42f47d/LICENSE",
+    "releaseSource": "https://github.com/localsend/localsend/releases/tag/v1.19.1",
+    "windowsAsset": "LocalSend-1.19.1-windows-x86-64.exe",
+    "alternatives": [
+      {
+        "name": "AirDrop",
+        "scenario": "跨设备传文件",
+        "reason": "Windows、安卓和苹果设备之间可以直接互传，不用注册。",
+        "limit": "双方都要安装应用并接入可互相访问的局域网。"
+      }
+    ]
+  },
+  {
+    "fullName": "rustdesk/rustdesk",
+    "name": "RustDesk",
+    "zh": "远程控制电脑、传输文件，也可自建中继服务器。",
+    "description": "Access remote desktops and transfer files using a public or self-hosted relay.",
+    "category": "系统工具",
+    "topics": [
+      "远程桌面",
+      "远程控制",
+      "文件传输"
+    ],
+    "language": "Rust",
+    "stars": 138391,
+    "forks": 22899,
+    "updatedAt": "2026-12-29T17:14:28Z",
+    "fetchedAt": "2026-12-29T17:28:19.198Z",
+    "icon": "assets/apps/rustdesk.png",
+    "iconSource": "https://raw.githubusercontent.com/rustdesk/rustdesk/3d0d3fe01808a65e66735f472365967d047827c7/res/icon.png",
+    "license": "AGPL-3.0",
+    "licenseSource": "https://github.com/rustdesk/rustdesk/blob/3d0d3fe01808a65e66735f472365967d047827c7/LICENCE",
+    "releaseSource": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.5",
+    "windowsAsset": "rustdesk-1.5.5-x86_64.exe",
+    "alternatives": [
+      {
+        "name": "TeamViewer",
+        "scenario": "远程桌面",
+        "reason": "支持跨平台远程协助，可自行部署 ID 和中继服务器。",
+        "limit": "自建服务需要自行维护，部分集中管理功能属于 Pro 版。"
+      }
+    ]
+  },
+  {
+    "fullName": "ShareX/ShareX",
+    "name": "ShareX",
+    "zh": "按快捷键截图、标注和录屏，自动保存或分享。",
+    "description": "Capture, annotate and share screenshots or record part of your display.",
+    "category": "影音设计",
+    "topics": [
+      "截图",
+      "录屏",
+      "标注",
+      "滚动截屏"
+    ],
+    "language": "C#",
+    "stars": 42821,
+    "forks": 4206,
+    "updatedAt": "2026-12-29T17:10:50Z",
+    "fetchedAt": "2026-12-29T17:28:19.198Z",
+    "icon": "assets/apps/sharex.png",
+    "iconSource": "https://raw.githubusercontent.com/ShareX/ShareX/f37106affc5753ffee424b78fdd45c4a698e9bd4/ShareX.Setup/MicrosoftStore/Assets/Square44x44Logo.altform-unplated_targetsize-256.png",
+    "license": "GPL-3.0",
+    "licenseSource": "https://github.com/ShareX/ShareX/blob/f37106affc5753ffee424b78fdd45c4a698e9bd4/LICENSE.txt",
+    "releaseSource": "https://github.com/ShareX/ShareX/releases/tag/v22.5.0",
+    "windowsAsset": "ShareX-22.5.0-setup-x64.exe",
+    "alternatives": [
+      {
+        "name": "Snagit",
+        "scenario": "截图与标注",
+        "reason": "为滚动截图、文字识别和上传设置快捷键，可连续执行多个操作。",
+        "limit": "适合截图和短录屏，复杂的视频剪辑需搭配其他工具。"
+      }
+    ]
+  },
+  {
+    "fullName": "ollama/ollama",
+    "name": "Ollama",
+    "zh": "在本机下载并运行大模型，通过接口接入其他应用。",
+    "description": "Run local language models and connect applications through an API.",
+    "category": "人工智能",
+    "topics": [
+      "本地模型",
+      "大语言模型",
+      "推理",
+      "LLM"
+    ],
+    "language": "Go",
+    "stars": 191845,
+    "forks": 19994,
+    "updatedAt": "2026-12-29T17:26:52Z",
+    "fetchedAt": "2026-12-29T17:28:19.198Z",
+    "icon": "assets/apps/ollama.png",
+    "iconSource": "https://ollama.com/public/android-chrome-icon-192x192.png",
+    "license": "MIT",
+    "licenseSource": "https://github.com/ollama/ollama/blob/16d307bab08134bb7c56d7b13aee7c225b4172b7/LICENSE",
+    "releaseSource": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+    "windowsAsset": "OllamaSetup.exe",
+    "alternatives": [
+      {
+        "name": "LM Studio",
+        "scenario": "本地模型运行",
+        "reason": "可用命令行切换模型，通过本地 API 接入聊天或开发工具。",
+        "limit": "模型和量化格式需确认兼容，运行速度取决于本机配置。"
+      }
+    ]
+  },
+  {
+    "fullName": "microsoft/terminal",
+    "name": "Windows Terminal",
+    "zh": "在多个标签页和分屏中切换命令行与 WSL 会话。",
+    "description": "Organize Command Prompt, PowerShell and WSL sessions in tabs and panes.",
+    "category": "开发工具",
+    "topics": [
+      "终端",
+      "命令行",
+      "分屏",
+      "WSL"
+    ],
+    "language": "C++",
+    "stars": 105793,
+    "forks": 9818,
+    "updatedAt": "2026-12-29T16:50:21Z",
+    "fetchedAt": "2026-12-29T17:28:19.198Z",
+    "icon": "assets/apps/terminal.png",
+    "iconSource": "https://raw.githubusercontent.com/microsoft/terminal/105bb39c99541ebe0e3a52ba4e8815b6d2bac2b9/res/terminal/images/StoreLogo.scale-400.png",
+    "license": "MIT",
+    "licenseSource": "https://github.com/microsoft/terminal/blob/2ffefb75a8f84700b55a3a572330aa2be7564775/LICENSE",
+    "releaseSource": "https://github.com/microsoft/terminal/releases/tag/v1.25.3551.0",
+    "windowsAsset": "Microsoft.WindowsTerminal_1.25.3551.0_8wekyb3d8bbwe.msixbundle",
+    "alternatives": [
+      {
+        "name": "SecureCRT",
+        "scenario": "多会话终端",
+        "reason": "为不同命令行配置独立的启动参数、快捷键和配色。",
+        "limit": "主要管理终端窗口，SSH 连接和文件传输依赖外部命令。"
+      }
+    ]
+  },
+  {
+    "fullName": "komi-store/komi-store",
+    "name": "Komi Store",
+    "zh": "浏览开源项目的发行版，挑选适合本机的安装包。",
+    "description": "Discover apps and browse releases hosted on GitHub, Codeberg and Forgejo.",
+    "category": "系统工具",
+    "topics": [
+      "应用商店",
+      "软件下载",
+      "版本更新"
+    ],
+    "language": "Kotlin",
+    "stars": 28118,
+    "forks": 1032,
+    "updatedAt": "2026-12-29T17:22:04Z",
+    "fetchedAt": "2026-12-29T17:28:19.198Z",
+    "icon": "assets/apps/komi-store.png",
+    "iconSource": "https://raw.githubusercontent.com/komi-store/komi-store/2870275f5f8b134035e01f9a43738dbe7f14ca57/media-resources/app_icon.png",
+    "license": "Apache-2.0",
+    "licenseSource": "https://github.com/komi-store/komi-store/blob/c19828c93841665468f0be7b6401ca83fba86d7d/LICENSE",
+    "releaseSource": "https://github.com/komi-store/komi-store/releases/tag/v1.9.4",
+    "windowsAsset": "Komi-Store-1.9.4.exe",
+    "alternatives": []
+  },
+  {
+    "fullName": "Molunerfinn/PicGo",
+    "name": "PicGo",
+    "zh": "粘贴图片即可上传到指定图床，自动复制图片链接。",
+    "description": "Upload images to a configured host and copy their links to the clipboard.",
+    "category": "效率办公",
+    "topics": [
+      "图床",
+      "图片上传",
+      "Markdown",
+      "博客"
+    ],
+    "language": "TypeScript",
+    "stars": 27613,
+    "forks": 2333,
+    "updatedAt": "2026-12-29T11:03:19Z",
+    "fetchedAt": "2026-12-29T17:28:29.658Z",
+    "icon": "assets/apps/picgo.png",
+    "iconSource": "https://raw.githubusercontent.com/Molunerfinn/PicGo/cca0abea616c201ca37af6d5789b65ba85b01166/public/squareLogo.png",
+    "license": "MIT",
+    "licenseSource": "https://github.com/Molunerfinn/PicGo/blob/cca0abea616c201ca37af6d5789b65ba85b01166/LICENSE",
+    "releaseSource": "https://github.com/Molunerfinn/PicGo/releases/tag/v3.1.0",
+    "windowsAsset": "PicGo-3.1.0-x64.exe",
+    "alternatives": []
+  },
+  {
+    "fullName": "ventoy/Ventoy",
+    "name": "Ventoy",
+    "zh": "把多个系统镜像复制到同一个启动 U 盘，开机时选择。",
+    "description": "Boot one of several ISO images copied onto a single USB drive.",
+    "category": "系统工具",
+    "topics": [
+      "启动盘",
+      "U盘",
+      "装机",
+      "ISO"
+    ],
+    "language": "C",
+    "stars": 82689,
+    "forks": 5198,
+    "updatedAt": "2026-12-29T17:18:29Z",
+    "fetchedAt": "2026-12-29T17:28:19.734Z",
+    "icon": "assets/apps/ventoy.png",
+    "iconSource": "https://raw.githubusercontent.com/ventoy/Ventoy/a54d7d296a4045dc019fee477dcf33eaa97ac7ef/ICON/logo_256.png",
+    "license": "GPL-3.0",
+    "licenseSource": "https://github.com/ventoy/Ventoy/blob/a54d7d296a4045dc019fee477dcf33eaa97ac7ef/COPYING",
+    "releaseSource": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.19",
+    "windowsAsset": "ventoy-1.1.19-windows.zip",
+    "alternatives": [
+      {
+        "name": "UltraISO",
+        "scenario": "多系统启动盘",
+        "reason": "初始化一次 U 盘后，直接复制或移除镜像就能调整启动菜单。",
+        "limit": "首次制作通常会清空 U 盘，镜像内容编辑需要其他软件。"
+      }
+    ]
+  },
+  {
+    "fullName": "upscayl/upscayl",
+    "name": "Upscayl",
+    "zh": "用本地 AI 模型放大照片和插画，支持批量处理。",
+    "description": "Enlarge photographs and illustrations in batches with local AI models.",
+    "category": "人工智能",
+    "topics": [
+      "图片放大",
+      "超分辨率",
+      "照片",
+      "插画"
+    ],
+    "language": "TypeScript",
+    "stars": 55207,
+    "forks": 2961,
+    "updatedAt": "2026-12-29T17:15:27Z",
+    "fetchedAt": "2026-12-29T17:28:19.734Z",
+    "icon": "assets/apps/upscayl.png",
+    "iconSource": "https://raw.githubusercontent.com/upscayl/upscayl/a00d55fee90e0f9435d5eaa86e76700df8199af8/build/icon.png",
+    "license": "AGPL-3.0",
+    "licenseSource": "https://github.com/upscayl/upscayl/blob/a00d55fee90e0f9435d5eaa86e76700df8199af8/LICENSE",
+    "releaseSource": "https://github.com/upscayl/upscayl/releases/tag/v2.15.0",
+    "windowsAsset": "upscayl-2.15.0-win.exe",
+    "alternatives": [
+      {
+        "name": "Topaz Gigapixel",
+        "scenario": "图片放大",
+        "reason": "可离线批量放大图片，为照片和插画选用不同模型。",
+        "limit": "通常需要支持 Vulkan 的显卡，生成的细节可能与原图有差异。"
+      }
+    ]
+  },
+  {
+    "fullName": "laurent22/joplin",
+    "name": "Joplin",
+    "zh": "离线整理笔记、待办和附件，按需跨设备同步。",
+    "description": "Organize notes, tasks and attachments offline and sync them across devices.",
+    "category": "效率办公",
+    "topics": [
+      "笔记",
+      "待办",
+      "Markdown",
+      "同步"
+    ],
+    "language": "TypeScript",
+    "stars": 57885,
+    "forks": 6621,
+    "updatedAt": "2026-12-30T06:54:28Z",
+    "fetchedAt": "2026-12-30T07:09:01.048Z",
+    "icon": "assets/apps/joplin.png",
+    "iconSource": "https://raw.githubusercontent.com/laurent22/joplin/483687db96912fcf88c530a92b445296ecb0ebfb/Assets/LinuxIcons/256x256.png",
+    "license": "AGPL-3.0+",
+    "licenseSource": "https://github.com/laurent22/joplin/blob/483687db96912fcf88c530a92b445296ecb0ebfb/LICENSE",
+    "releaseSource": "https://github.com/laurent22/joplin/releases/tag/v3.7.27",
+    "windowsAsset": "Joplin-Setup-3.7.27.exe",
+    "alternatives": [
+      {
+        "name": "Evernote",
+        "scenario": "个人笔记",
+        "reason": "笔记可以离线编辑，支持 Markdown 和自选同步服务。",
+        "limit": "迁移复杂排版时需检查格式，自建同步服务需要自行配置。"
+      }
+    ]
+  },
+  {
+    "fullName": "Zettlr/Zettlr",
+    "name": "Zettlr",
+    "zh": "用 Markdown 写长文，管理文献引用并导出文档。",
+    "description": "Draft long-form Markdown documents, manage citations and export manuscripts.",
+    "category": "效率办公",
+    "topics": [
+      "笔记",
+      "论文",
+      "写作",
+      "Markdown"
+    ],
+    "language": "TypeScript",
+    "stars": 14081,
+    "forks": 893,
+    "updatedAt": "2026-12-29T17:17:31Z",
+    "fetchedAt": "2026-12-30T07:09:01.668Z",
+    "icon": "assets/apps/zettlr.png",
+    "iconSource": "https://raw.githubusercontent.com/Zettlr/Zettlr/20f54980b04e61cc6a36571a9615f16d171c697a/resources/icons/png/256x256.png",
+    "license": "GPL-3.0",
+    "licenseSource": "https://github.com/Zettlr/Zettlr/blob/20f54980b04e61cc6a36571a9615f16d171c697a/LICENSE",
+    "releaseSource": "https://github.com/Zettlr/Zettlr/releases/tag/v4.11.1",
+    "windowsAsset": "Zettlr-4.11.1-x64.exe",
+    "alternatives": [
+      {
+        "name": "Typora",
+        "scenario": "长文与论文写作",
+        "reason": "内置项目管理和引文功能，可配合 Zotero 整理参考文献。",
+        "limit": "侧重学术写作，实时预览与导出样式和 Typora 有差异。"
+      }
+    ]
+  },
+  {
+    "fullName": "ONLYOFFICE/DesktopEditors",
+    "name": "ONLYOFFICE Desktop Editors",
+    "zh": "在同一个桌面套件里编辑文档、电子表格和演示文稿。",
+    "description": "Edit documents, spreadsheets and presentations in a desktop office suite.",
+    "category": "效率办公",
+    "topics": [
+      "办公套件",
+      "文档",
+      "表格",
+      "演示文稿",
+      "PDF"
+    ],
+    "language": "",
+    "stars": 6092,
+    "forks": 613,
+    "updatedAt": "2026-12-30T04:44:22Z",
+    "fetchedAt": "2026-12-30T07:09:00.196Z",
+    "icon": "assets/apps/onlyoffice.png",
+    "iconSource": "https://raw.githubusercontent.com/ONLYOFFICE/desktop-apps/332c1905a5361dd4139481827b7ad4f4a9facd85/macos/ONLYOFFICE/Images.xcassets/AppIcon.appiconset/256x256.png",
+    "license": "AGPL-3.0",
+    "licenseSource": "https://github.com/ONLYOFFICE/DesktopEditors/blob/f05b333402617733e8ed226c00fbfd53cfb1a1fe/LICENSE",
+    "releaseSource": "https://github.com/ONLYOFFICE/DesktopEditors/releases/tag/v10.0.0",
+    "windowsAsset": "DesktopEditors_x64.exe",
+    "alternatives": [
+      {
+        "name": "Microsoft Office",
+        "scenario": "文档与表格",
+        "reason": "可离线编辑 DOCX、XLSX 和 PPTX，常用格式无需转换。",
+        "limit": "复杂排版需复核，依赖 VBA 的宏通常要改写为 JavaScript。"
+      }
+    ]
+  },
+  {
+    "fullName": "obsproject/obs-studio",
+    "name": "OBS Studio",
+    "zh": "组合屏幕、摄像头和音频，录制视频或进行直播。",
+    "description": "Mix displays, cameras and audio sources for recording and streaming.",
+    "category": "影音设计",
+    "topics": [
+      "直播",
+      "录屏",
+      "录制",
+      "推流"
+    ],
+    "language": "C",
+    "stars": 81962,
+    "forks": 11762,
+    "updatedAt": "2026-12-30T07:00:49Z",
+    "fetchedAt": "2026-12-30T07:09:02.310Z",
+    "icon": "assets/apps/obs.png",
+    "iconSource": "https://raw.githubusercontent.com/obsproject/obs-studio/e34d7ce628c70bb3bb57565559fa19525d0b691d/frontend/cmake/linux/icons/obs-logo-256.png",
+    "license": "GPL-2.0",
+    "licenseSource": "https://github.com/obsproject/obs-studio/blob/e34d7ce628c70bb3bb57565559fa19525d0b691d/COPYING",
+    "releaseSource": "https://github.com/obsproject/obs-studio/releases/tag/33.1.0",
+    "windowsAsset": "OBS-Studio-33.1.0-Windows-x64-Installer.exe",
+    "alternatives": [
+      {
+        "name": "XSplit Broadcaster",
+        "scenario": "直播与录制",
+        "reason": "自由组合多个视频源和音轨，用场景切换不同的直播布局。",
+        "limit": "需要自行配置编码器和输出参数，后期剪辑需另配软件。"
+      }
+    ]
+  },
+  {
+    "fullName": "mltframework/shotcut",
+    "name": "Shotcut",
+    "zh": "用多轨时间线剪辑视频，添加转场、滤镜和字幕。",
+    "description": "Edit video on a multitrack timeline with transitions, filters and subtitles.",
+    "category": "影音设计",
+    "topics": [
+      "剪辑",
+      "视频编辑",
+      "多轨",
+      "字幕"
+    ],
+    "language": "C++",
+    "stars": 16104,
+    "forks": 1643,
+    "updatedAt": "2026-12-30T06:21:59Z",
+    "fetchedAt": "2026-12-30T07:09:02.616Z",
+    "icon": "assets/apps/shotcut.png",
+    "iconSource": "https://raw.githubusercontent.com/mltframework/shotcut/e9fed3a6e8f32e94b17da0a5e6488203721e0243/icons/shotcut-logo-320x320.png",
+    "license": "GPL-3.0",
+    "licenseSource": "https://github.com/mltframework/shotcut/blob/e9fed3a6e8f32e94b17da0a5e6488203721e0243/COPYING",
+    "releaseSource": "https://github.com/mltframework/shotcut/releases/tag/v26.11.15",
+    "windowsAsset": "shotcut-win64-26.11.15.exe",
+    "alternatives": [
+      {
+        "name": "Adobe Premiere Pro",
+        "scenario": "视频剪辑",
+        "reason": "支持多轨剪辑、关键帧和代理文件，可直接处理多种视频格式。",
+        "limit": "不能直接沿用 Premiere 工程和专用插件，迁移前需导出素材。"
+      }
+    ]
+  },
+  {
+    "fullName": "HandBrake/HandBrake",
+    "name": "HandBrake",
+    "zh": "批量压缩和转换视频，调整编码、字幕与音轨。",
+    "description": "Transcode videos in batches with presets, audio selection and subtitle controls.",
+    "category": "影音设计",
+    "topics": [
+      "转码",
+      "视频压缩",
+      "编码",
+      "字幕"
+    ],
+    "language": "C",
+    "stars": 25653,
+    "forks": 1814,
+    "updatedAt": "2026-12-30T05:42:30Z",
+    "fetchedAt": "2026-12-30T07:09:02.927Z",
+    "icon": "assets/apps/handbrake.png",
+    "iconSource": "https://raw.githubusercontent.com/HandBrake/HandBrake/7599beea4bd8aa113a341935c799de4a4b4e84a5/gtk/icons/256x256/apps/fr.handbrake.ghb.png",
+    "license": "GPL-2.0",
+    "licenseSource": "https://github.com/HandBrake/HandBrake/blob/7599beea4bd8aa113a341935c799de4a4b4e84a5/COPYING",
+    "releaseSource": "https://github.com/HandBrake/HandBrake/releases/tag/1.12.0",
+    "windowsAsset": "HandBrake-1.12.0-x86_64-Win_GUI.exe",
+    "alternatives": [
+      {
+        "name": "Adobe Media Encoder",
+        "scenario": "视频转码",
+        "reason": "用预设和任务队列批量转换视频，可分别调整音轨和字幕。",
+        "limit": "主要处理现成的视频文件，不能直接渲染 Adobe 工程。"
+      }
+    ]
+  },
+  {
+    "fullName": "audacity/audacity",
+    "name": "Audacity",
+    "zh": "录制、剪辑和混合多轨音频，清理录音中的噪声。",
+    "description": "Record, edit and mix multiple audio tracks with noise reduction tools.",
+    "category": "影音设计",
+    "topics": [
+      "音频编辑",
+      "混音",
+      "降噪",
+      "录音"
+    ],
+    "language": "C++",
+    "stars": 19507,
+    "forks": 2811,
+    "updatedAt": "2026-12-30T04:43:48Z",
+    "fetchedAt": "2026-12-30T07:09:03.608Z",
+    "icon": "assets/apps/audacity.png",
+    "iconSource": "https://raw.githubusercontent.com/audacity/audacity/997a7061bd6dfc947125a8637b5a9fdbae9cd2da/share/icons/AppIcon/AU4_AppIcon_256x256.png",
+    "license": "GPL-3.0",
+    "licenseSource": "https://github.com/audacity/audacity/blob/997a7061bd6dfc947125a8637b5a9fdbae9cd2da/LICENSE.txt",
+    "releaseSource": "https://github.com/audacity/audacity/releases/tag/Audacity-4.0.2",
+    "windowsAsset": "audacity-win-4.0.2-x86_64.msi",
+    "alternatives": [
+      {
+        "name": "Adobe Audition",
+        "scenario": "音频剪辑",
+        "reason": "在本地完成多轨录音、剪切拼接、降噪和音量调整。",
+        "limit": "适合播客和常规录音，Audition 会话和效果链需要重新设置。"
+      }
+    ]
+  },
+  {
+    "fullName": "VSCodium/vscodium",
+    "name": "VSCodium",
+    "zh": "基于 Code - OSS 构建的编辑器，默认关闭遥测。",
+    "description": "Use a community build of Code - OSS with telemetry disabled by default.",
+    "category": "开发工具",
+    "topics": [
+      "代码编辑器",
+      "VS Code",
+      "Open VSX",
+      "编程"
+    ],
+    "language": "Shell",
+    "stars": 34648,
+    "forks": 1978,
+    "updatedAt": "2026-12-30T06:20:50Z",
+    "fetchedAt": "2026-12-30T07:09:03.631Z",
+    "icon": "assets/apps/vscodium.png",
+    "iconSource": "https://raw.githubusercontent.com/VSCodium/vscodium/822731d026fbdad499a488542b56c96c08e9e68d/src/stable/resources/win32/code.ico",
+    "license": "MIT",
+    "licenseSource": "https://github.com/VSCodium/vscodium/blob/822731d026fbdad499a488542b56c96c08e9e68d/LICENSE",
+    "releaseSource": "https://github.com/VSCodium/vscodium/releases/tag/1.143.17232",
+    "windowsAsset": "VSCodiumSetup-x64-1.143.17232.exe",
+    "alternatives": [
+      {
+        "name": "Visual Studio Code",
+        "scenario": "代码编辑",
+        "reason": "使用 Code - OSS 源码构建，默认关闭遥测，提供社区发行包。",
+        "limit": "默认扩展源为 Open VSX，部分微软专属扩展和服务不可用。"
+      }
+    ]
+  },
+  {
+    "fullName": "notepad-plus-plus/notepad-plus-plus",
+    "name": "Notepad++",
+    "zh": "用多标签页编辑代码和文本，跨文件搜索替换。",
+    "description": "Edit text and code in tabs and search or replace across multiple files.",
+    "category": "开发工具",
+    "topics": [
+      "文本编辑",
+      "记事本",
+      "正则表达式",
+      "代码高亮"
+    ],
+    "language": "C++",
+    "stars": 30313,
+    "forks": 5498,
+    "updatedAt": "2026-12-30T06:32:54Z",
+    "fetchedAt": "2026-12-30T07:09:03.514Z",
+    "icon": "assets/apps/notepad-plus-plus.png",
+    "iconSource": "https://raw.githubusercontent.com/notepad-plus-plus/notepad-plus-plus/89d99ca709cc0f9bc1092f220bc1841bd4d6d7d3/PowerEditor/src/icons/npp.ico",
+    "license": "GPL-3.0",
+    "licenseSource": "https://github.com/notepad-plus-plus/notepad-plus-plus/blob/89d99ca709cc0f9bc1092f220bc1841bd4d6d7d3/LICENSE",
+    "releaseSource": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.9.1",
+    "windowsAsset": "npp.8.9.9.1.Installer.x64.exe",
+    "alternatives": [
+      {
+        "name": "Sublime Text",
+        "scenario": "文本与代码编辑",
+        "reason": "支持语法高亮、宏录制和正则表达式批量替换。",
+        "limit": "主要面向 Windows，Sublime Text 插件和快捷键不能直接迁移。"
+      }
+    ]
+  },
+  {
+    "fullName": "gitextensions/gitextensions",
+    "name": "Git Extensions",
+    "zh": "用图形界面查看 Git 提交历史、切换分支和合并代码。",
+    "description": "Browse Git history, switch branches and merge changes in a graphical client.",
+    "category": "开发工具",
+    "topics": [
+      "Git",
+      "版本控制",
+      "分支",
+      "提交"
+    ],
+    "language": "C#",
+    "stars": 8679,
+    "forks": 2251,
+    "updatedAt": "2026-12-30T03:00:30Z",
+    "fetchedAt": "2026-12-30T07:09:04.154Z",
+    "icon": "assets/apps/git-extensions.png",
+    "iconSource": "https://raw.githubusercontent.com/gitextensions/gitextensions/c7012d9b197551d764610f9138ce3d8bc103a809/setup/assets/Logo/git-extensions-logo-256px.png",
+    "license": "GPL-3.0",
+    "licenseSource": "https://github.com/gitextensions/gitextensions/blob/c7012d9b197551d764610f9138ce3d8bc103a809/LICENSE.md",
+    "releaseSource": "https://github.com/gitextensions/gitextensions/releases/tag/v7.2.1",
+    "windowsAsset": "GitExtensions-x64-7.2.1.7-0aea2d6df.msi",
+    "alternatives": [
+      {
+        "name": "GitKraken",
+        "scenario": "Git 图形客户端",
+        "reason": "用提交图追踪分支变化，可从资源管理器打开本地仓库。",
+        "limit": "主要面向 Windows 和本地仓库，团队协作仍需代码托管平台。"
+      }
+    ]
+  },
+  {
+    "fullName": "keepassxreboot/keepassxc",
+    "name": "KeePassXC",
+    "zh": "把密码保存在本地加密数据库中，支持浏览器自动填充。",
+    "description": "Store passwords in local encrypted databases and fill logins in a browser.",
+    "category": "系统工具",
+    "topics": [
+      "密码管理",
+      "密码库",
+      "自动填充",
+      "KDBX"
+    ],
+    "language": "C++",
+    "stars": 30953,
+    "forks": 2183,
+    "updatedAt": "2026-12-30T05:47:27Z",
+    "fetchedAt": "2026-12-30T07:09:04.385Z",
+    "icon": "assets/apps/keepassxc.png",
+    "iconSource": "https://raw.githubusercontent.com/keepassxreboot/keepassxc/e34978152a4acb1952a666ea03c28c6f1e996f96/share/branding/png/keepassxc-256x256.png",
+    "license": "GPL-2.0 / 3.0",
+    "licenseSource": "https://github.com/keepassxreboot/keepassxc/blob/e34978152a4acb1952a666ea03c28c6f1e996f96/COPYING",
+    "releaseSource": "https://github.com/keepassxreboot/keepassxc/releases/tag/2.8.0",
+    "windowsAsset": "KeePassXC-2.8.0-x64.msi",
+    "alternatives": [
+      {
+        "name": "1Password",
+        "scenario": "密码管理",
+        "reason": "用本地 KDBX 文件管理密码，接入浏览器扩展后可自动填充。",
+        "limit": "跨设备同步和备份需自行安排，移动端要搭配兼容的客户端。"
+      }
+    ]
+  },
+  {
+    "fullName": "ip7z/7zip",
+    "name": "7-Zip",
+    "zh": "创建和解压多种格式的压缩包，支持分卷和加密。",
+    "description": "Create and extract archives with support for encryption and split volumes.",
+    "category": "系统工具",
+    "topics": [
+      "压缩",
+      "解压",
+      "分卷",
+      "ZIP",
+      "RAR"
+    ],
+    "language": "C++",
+    "stars": 4941,
+    "forks": 565,
+    "updatedAt": "2026-12-30T04:41:40Z",
+    "fetchedAt": "2026-12-30T07:09:04.142Z",
+    "icon": "assets/apps/7zip.png",
+    "iconSource": "https://raw.githubusercontent.com/ip7z/7zip/d3296e39e1f1f92c7b41c0c3848e65640428d42d/CPP/7zip/UI/FileManager/FM.ico",
+    "license": "LGPL-2.1+ / BSD / unRAR",
+    "licenseSource": "https://github.com/ip7z/7zip/blob/d3296e39e1f1f92c7b41c0c3848e65640428d42d/DOC/License.txt",
+    "releaseSource": "https://github.com/ip7z/7zip/releases/tag/26.06",
+    "windowsAsset": "7z2606-x64.exe",
+    "alternatives": [
+      {
+        "name": "WinRAR",
+        "scenario": "文件压缩与解压",
+        "reason": "可创建 7z、ZIP 压缩包，并解压 RAR 等多种格式。",
+        "limit": "可读取 RAR 文件，无法新建 RAR 压缩包。"
+      }
+    ]
+  },
+  {
+    "fullName": "Flow-Launcher/Flow.Launcher",
+    "name": "Flow Launcher",
+    "zh": "用快捷键启动应用、搜索文件或执行插件命令。",
+    "description": "Launch programs, search files and run plugin commands from the keyboard.",
+    "category": "效率办公",
+    "topics": [
+      "启动器",
+      "快速搜索",
+      "文件搜索",
+      "快捷键"
+    ],
+    "language": "C#",
+    "stars": 16493,
+    "forks": 740,
+    "updatedAt": "2026-12-30T06:25:43Z",
+    "fetchedAt": "2026-12-30T07:09:04.904Z",
+    "icon": "assets/apps/flow-launcher.png",
+    "iconSource": "https://raw.githubusercontent.com/Flow-Launcher/Flow.Launcher/052e14f9686ad5c926fb68bb3920c7fad5c0c089/Artworks/Logo/logo256.png",
+    "license": "MIT",
+    "licenseSource": "https://github.com/Flow-Launcher/Flow.Launcher/blob/052e14f9686ad5c926fb68bb3920c7fad5c0c089/LICENSE",
+    "releaseSource": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v2.1.4",
+    "windowsAsset": "Flow-Launcher-Setup.exe",
+    "alternatives": [
+      {
+        "name": "Listary",
+        "scenario": "快速启动与搜索",
+        "reason": "在同一输入框搜索应用、文件和网页，也可安装插件扩展功能。",
+        "limit": "以独立启动栏为主，文件对话框中的操作习惯有所不同。"
+      }
+    ]
+  },
+  {
+    "fullName": "janhq/jan",
+    "name": "Jan",
+    "zh": "在电脑上离线使用本地模型，也可连接云端模型。",
+    "description": "Chat with models running locally or connect to a remote model provider.",
+    "category": "人工智能",
+    "topics": [
+      "AI聊天",
+      "本地模型",
+      "离线助手",
+      "LLM"
+    ],
+    "language": "Rust",
+    "stars": 46953,
+    "forks": 3397,
+    "updatedAt": "2026-12-30T05:35:22Z",
+    "fetchedAt": "2026-12-30T07:09:04.980Z",
+    "icon": "assets/apps/jan.png",
+    "iconSource": "https://raw.githubusercontent.com/janhq/jan/49a84bdeaebdfc0f36c00f252eb638f516a48432/src-tauri/icons-windows/icon.png",
+    "license": "Apache-2.0",
+    "licenseSource": "https://github.com/janhq/jan/blob/49a84bdeaebdfc0f36c00f252eb638f516a48432/LICENSE",
+    "releaseSource": "https://github.com/janhq/jan/releases/tag/v0.8.8",
+    "windowsAsset": "Jan_0.8.8_x64-setup.exe",
+    "alternatives": [
+      {
+        "name": "ChatGPT",
+        "scenario": "本地 AI 对话",
+        "reason": "将模型下载到本机后，可以离线对话，也可切换到远程模型。",
+        "limit": "效果受所选模型和硬件影响，不包含 ChatGPT 的订阅功能。"
+      }
+    ]
+  },
+  {
+    "fullName": "CherryHQ/cherry-studio",
+    "name": "Cherry Studio",
+    "zh": "在一个桌面应用里切换多家 AI 模型，管理知识库。",
+    "description": "Switch between AI providers and organize knowledge bases in one desktop app.",
+    "category": "人工智能",
+    "topics": [
+      "AI助手",
+      "大模型",
+      "知识库",
+      "对话"
+    ],
+    "language": "TypeScript",
+    "stars": 54947,
+    "forks": 5497,
+    "updatedAt": "2026-12-29T17:07:33Z",
+    "fetchedAt": "2026-12-29T17:28:19.198Z",
+    "icon": "assets/apps/cherry-studio.png",
+    "iconSource": "https://raw.githubusercontent.com/CherryHQ/cherry-studio/7855f31df9675c868b40acb183b352a0835ac2b8/build/icon.png",
+    "license": "AGPL-3.0",
+    "licenseSource": "https://github.com/CherryHQ/cherry-studio/blob/66641dadcfc05cd10a0cd25287305ac24839ec49/LICENSE",
+    "releaseSource": "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.12",
+    "windowsAsset": "Cherry-Studio-2.2.12-win-x64-setup.exe",
+    "alternatives": [
+      {
+        "name": "Poe",
+        "scenario": "多模型聊天",
+        "reason": "集中管理多个模型提供方，结合知识库和 MCP 工具进行对话。",
+        "limit": "通常需要自行配置 API 或本地模型，外部服务可能单独计费。"
+      }
+    ]
+  },
+  {
+    "fullName": "LibreHardwareMonitor/LibreHardwareMonitor",
+    "name": "Libre Hardware Monitor",
+    "zh": "实时查看处理器、显卡和硬盘的温度、频率与负载。",
+    "description": "Monitor temperatures, clock speeds and loads across supported PC hardware.",
+    "category": "系统工具",
+    "topics": [
+      "硬件监测",
+      "温度",
+      "风扇",
+      "CPU",
+      "GPU"
+    ],
+    "language": "C#",
+    "stars": 9786,
+    "forks": 1101,
+    "updatedAt": "2026-12-30T05:35:32Z",
+    "fetchedAt": "2026-12-30T07:09:04.981Z",
+    "icon": "assets/apps/librehardwaremonitor.png",
+    "iconSource": "https://raw.githubusercontent.com/LibreHardwareMonitor/LibreHardwareMonitor/ba9a4df0d5c0395bc993509d8bfc8520e393c3e2/LibreHardwareMonitor.Windows.Forms/Resources/icon.ico",
+    "license": "MPL-2.0",
+    "licenseSource": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/blob/ba9a4df0d5c0395bc993509d8bfc8520e393c3e2/LICENSE",
+    "releaseSource": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/releases/tag/v0.9.6",
+    "windowsAsset": "LibreHardwareMonitor.zip",
+    "alternatives": [
+      {
+        "name": "AIDA64",
+        "scenario": "硬件监测",
+        "reason": "集中查看处理器、显卡、主板和磁盘上可用的传感器读数。",
+        "limit": "可用读数取决于硬件和驱动，主要用于监测，缺少完整基准测试套件。"
+      }
+    ]
+  }
+]

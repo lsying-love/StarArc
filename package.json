@@ -1,26 +1,26 @@
 {
   "name": "stararc",
   "productName": "StarArc",
-  "version": "1.0.1",
+  "version": "1.2.0",
   "homepage": "https://github.com/lsying-love/StarArc",
   "repository": "github:lsying-love/StarArc",
   "description": "星屿 · GitHub 中文项目发现与收藏",
   "private": true,
-  "main": "main.cjs",
   "scripts": {
-    "start": "electron .",
+    "start": "tauri dev",
     "test": "node --test test/*.test.cjs",
-    "smoke": "node scripts/smoke.cjs",
+    "test:rust": "cargo test --release --manifest-path src-tauri/Cargo.toml",
+    "smoke": "node scripts/tauri-smoke.mjs",
+    "smoke:market": "node scripts/tauri-smoke.mjs",
     "assets": "node scripts/assets.cjs",
-    "build": "node scripts/build.mjs",
+    "build": "tauri build --bundles nsis && node scripts/package-tauri.mjs",
+    "build:compact": "npm run build",
     "boards": "node scripts/update-boards.cjs"
   },
   "devDependencies": {
-    "@electron/asar": "4.3.4",
     "@resvg/resvg-js": "2.6.2",
-    "electron": "45.8.2",
+    "@tauri-apps/cli": "2.13.1",
     "lucide": "1.96.0",
-    "playwright-core": "1.66.1",
-    "resedit": "3.1.1"
+    "playwright-core": "1.66.1"
   }
 }

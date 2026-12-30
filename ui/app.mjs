@@ -1,4 +1,7 @@
-import { categories, periods, keyOf, filterItems, groupIds, mergeProjects, shortNumber, isWindows, readableSize } from './catalog.mjs';
+import './desktop.mjs';
+import { networkActions } from './network.mjs';
+import { categories, periods, keyOf, filterItems, groupIds, mergeProjects, shortNumber } from './catalog.mjs';
+import { marketViews, createMarket, storeApps } from './market.mjs';
 import { glyphs, avatars, icons } from './assets/icons.mjs';
 import { defaultProfile, profileLogin, profileUrl } from './profile.mjs';
 
@@ -44,7 +47,8 @@ const releases = new Map();
 const pending = new Set();
 const failures = new Map();
 const attempted = new Set();
-let boards, picks, homepage, version, catalog, visible = new Map();
+let boards, picks, homepage, version, catalog, market, apps, arch, visible = new Map();
+let storeByKey = new Map();
 let detail = null, mode = '';
 let period = 'daily', pointer = 0;
 const state = (view, overrides = {}) => ({
@@ -54,8 +58,18 @@ const stack = [state('home')];
 const current = () => stack[pointer];
 const board = () => boards.find(b => b.id === period);
 const boardName = id => id === 'top' ? periods[id] : periods[id] + '榜';
-const names = { home: '发现', rank: '排行榜', groups: '分类浏览', saved: '我的收藏', recent: '最近浏览', picks: 'Windows 精选', search: '搜索结果' };
-const nav = { home: 'Compass', rank: 'ChartNoAxesColumn', groups: 'LayoutGrid', saved: 'Bookmark', recent: 'History' };
+const names = { home: '发现', rank: '排行榜', groups: '分类浏览', saved: '我的收藏', recent: '最近浏览', picks: 'Windows 精选', search: '搜索结果',
+  store: '应用商店', alternatives: '开源平替', updates: '更新中心', downloads: '下载管理' };
+const nav = { home: 'Compass', store: 'ShoppingBag', alternatives: 'ArrowLeftRight', rank: 'ChartNoAxesColumn', groups: 'LayoutGrid',
+  updates: 'CircleFadingArrowUp', downloads: 'CircleArrowDown', saved: 'Bookmark', recent: 'History' };
+const scoped = () => ['store', 'alternatives'].includes(current().view);
+function rebuildCatalog() {
+  catalog = mergeProjects(boards, picks);
+  for (const app of apps) {
+    const key = keyOf(app), existing = catalog.get(key);
+    catalog.set(key, existing ? { ...existing, aliases: [...(existing.aliases || []), ...app.aliases, app.zh] } : app);
+  }
+}
 
 function navigate(next, replace = false) {
   current().y = scroll.scrollTop;
@@ -75,6 +89,7 @@ function changeView() {
   input.value = current().q;
   render();
   scroll.scrollTop = current().y;
+  if (current().view === 'updates') market.scan();
   autoSync();
 }
 function theme() {
@@ -82,6 +97,10 @@ function theme() {
   api.theme(prefs.theme).catch(e => notify(e.message));
 }
 function toolbar() {
+  const view = current().view;
+  const placeholder = view === 'alternatives' ? '搜索软件名或使用场景' : view === 'store' ? '搜索商店应用或功能' : '搜索项目、作者或关键词';
+  input.placeholder = placeholder;
+  input.setAttribute('aria-label', placeholder);
   $('#navbuttons').innerHTML =
     button('menu', svg('PanelLeft'), 'icon menu-btn', '显示侧栏') +
     button('back', svg('ChevronLeft', 21), 'icon', '后退 (Alt + ←)', pointer ? '' : 'disabled') +
@@ -89,8 +108,10 @@ function toolbar() {
   $('#actions').innerHTML =
     button('chinese', svg('Languages', 19) + '<span>中文</span>', 'icon toggle-cn' + (prefs.chinese ? ' on' : ''),
       prefs.chinese ? '已优先显示中文简介，点击查看原文' : '点击优先显示中文简介', `aria-pressed="${prefs.chinese}"`) +
-    button('refresh', svg('RefreshCw', 17, pending.has(period) ? 'spin' : ''), 'icon refresh',
-      '刷新' + boardName(period) + ' (Ctrl + R)', pending.has(period) ? 'disabled' : '');
+    (marketViews.includes(view) ?
+      button('go', svg('FolderDown', 19), 'icon', '下载管理', 'data-view="downloads"') :
+      button('refresh', svg('RefreshCw', 17, pending.has(period) ? 'spin' : ''), 'icon refresh',
+        '刷新' + boardName(period) + ' (Ctrl + R)', pending.has(period) ? 'disabled' : ''));
   $('#search').classList.toggle('filled', !!input.value);
 }
 
@@ -99,8 +120,9 @@ function sidebar() {
   const { view, group } = current();
   const main = Object.keys(nav).map(id => {
     const active = view === id && !(id === 'groups' && group);
-    return go(id, svg(nav[id], 20) + names[id] +
-      (id === 'saved' && saved.size ? `<small>${saved.size}</small>` : ''), 'side' + (active ? ' active' : ''));
+    const n = id === 'saved' ? saved.size : market.count(id);
+    return (id === 'updates' ? '<div class="section-label">资料库</div>' : '') +
+      go(id, svg(nav[id], 20) + names[id] + (n ? `<small>${n}</small>` : ''), 'side' + (active ? ' active' : ''));
   });
   const cats = categories.slice(0, 6).map(([id, name, icon, color]) =>
     button('category', `<span style="color:${color}">${svg(icon, 19)}</span>${name}`,
@@ -119,10 +141,11 @@ const colors = { Python: '#397bae', JavaScript: '#e7bd18', TypeScript: '#3178c6'
 
 function art(item, eager = false) {
   const [owner, repo] = keyOf(item).split('/');
+  const local = storeByKey.get(keyOf(item))?.icon || (item.icon === 'assets/mark.svg' ? item.icon : '');
   const file = icons[keyOf(item)];
-  const source = file ? './assets/apps/' + file : avatars[owner] ? './assets/avatars/' + avatars[owner] :
+  const source = local ? './' + local : file ? './assets/apps/' + file : avatars[owner] ? './assets/avatars/' + avatars[owner] :
     'https://avatars.githubusercontent.com/' + (item.ownerId ? 'u/' + item.ownerId + '?s=128' : owner + '?size=128');
-  return `<span class="avatar ${file ? 'app-logo' : ''}" aria-hidden="true">
+  return `<span class="avatar ${file || local ? 'app-logo' : ''}" aria-hidden="true">
     <span>${esc(repo[0].toUpperCase())}</span>
     <img src="${esc(source)}" loading="${eager ? 'eager' : 'lazy'}" alt="" draggable="false">
   </span>`;
@@ -138,7 +161,7 @@ function summary(item) {
 }
 function meta(item) {
   const lang = item.language;
-  return `<span class="meta"><span title="${item.stars.toLocaleString()} Stars">${svg('Star', 13)}${shortNumber(item.stars)}</span>
+  return `<span class="meta">${Number.isFinite(item.stars) ? `<span title="${item.stars.toLocaleString()} Stars">${svg('Star', 13)}${shortNumber(item.stars)}</span>` : '<span>应用商店</span>'}
     ${lang ? `<span><i style="background:${colors[lang] ?? '#8c91a1'}"></i>${esc(lang)}</span>` : ''}
     ${['home', 'rank'].includes(current().view) && Number.isFinite(item.gain) ? `<span class="gain" title="${periods[period]}新增星标">+${item.gain.toLocaleString()}</span>` : ''}</span>`;
 }
@@ -207,7 +230,7 @@ function home() {
       <div class="ranking">${b.items.slice(0, 6).map((item, i) => row(item, i + 1, 'compact')).join('')}</div>
     </section>
     <section class="block picks-block">
-      <div class="section-head"><h2>Windows 精选</h2>${go('picks', '查看全部' + svg('ChevronRight', 16), 'link more')}</div>
+      <div class="section-head"><h2>Windows 精选</h2>${go('store', '应用商店' + svg('ChevronRight', 16), 'link more')}</div>
       ${pickGrid(picks.slice(1, 7))}
     </section>${sourceInfo(b)}`;
 }
@@ -297,12 +320,18 @@ function render() {
   visible = new Map();
   toolbar();
   sidebar();
-  page.innerHTML = current().view === 'home' ? home() : listing();
+  page.innerHTML = marketViews.includes(current().view) ? market.render(current()) : current().view === 'home' ? home() : listing();
 }
 function resetFilters() {
   Object.assign(current(), { group: current().view === 'groups' ? current().group : '', language: '', sort: '' });
 }
 function localSearch() {
+  if (scoped()) {
+    Object.assign(current(), { q:input.value, target:'' });
+    render();
+    scroll.scrollTop = 0;
+    return;
+  }
   const query = input.value.trim();
   if (!query) {
     if (current().view === 'search') move(-1);
@@ -343,7 +372,7 @@ async function sync(id, manual = false) {
     const updated = await api.refresh(id);
     boards = boards.map(b => b.id === id ? updated : b);
     failures.delete(id);
-    catalog = mergeProjects(boards, picks);
+    rebuildCatalog();
     if (updated.cacheWarning) notify('已更新，但本地缓存写入失败。');
     else if (manual) notify(`${boardName(id)}已更新，共 ${updated.items.length} 个项目`);
   } catch (error) {
@@ -382,6 +411,7 @@ function toggleSaved(key) {
   notify(saved.has(key) ? '已加入我的收藏' : '已取消收藏');
 }
 function showSheet(type, html) {
+  if (type !== 'detail' && type !== 'acquire') detail = null;
   mode = type;
   document.body.classList.remove('menu');
   dialog.className = type;
@@ -423,31 +453,24 @@ async function translateCurrent() {
     if (detail === d) aboutText();
   }
 }
-function downloadList(result) {
-  const windows = result.assets.filter(asset => isWindows(asset.name));
-  const list = windows.slice(0, 5).map(a =>
-    ext(a.url, svg('ArrowDownToLine', 17) + `<span>${esc(a.name)}</span><small>${readableSize(a.size)}</small>`, 'asset')).join('');
-  return `<div class="section-head"><h3>最新发布</h3>${ext(result.url, '全部文件' + svg('ArrowUpRight', 15))}</div>
-    <p class="version">${esc(result.tag)} · ${new Date(result.publishedAt).toLocaleDateString('zh-CN')}</p>
-    ${windows.length ? list + '<small class="hint">点击文件将通过浏览器下载。运行前请核对发布者和系统架构。</small>' : '<p>该版本未找到 Windows 安装包或压缩包。</p>'}`;
-}
-async function release() {
+async function release(force = false) {
   const d = detail;
   const key = keyOf(d.item);
   const slot = $('#release');
   slot.innerHTML = `<h3>最新发布</h3><p class="loading">${busy()}正在读取 GitHub 发布信息…</p>`;
   try {
     const cached = releases.get(key);
-    const result = cached && Date.now() - cached.time < 600000 ? cached.data : await api.release(d.item.fullName);
+    const result = !force && cached && Date.now() - cached.time < 600000 ? cached.data : await api.release(d.item.fullName);
     releases.set(key, { time: Date.now(), data: result });
     if (detail !== d) return;
-    slot.innerHTML = result ? downloadList(result) : '<h3>最新发布</h3><p>该仓库暂无公开的正式发布版本。</p>';
+    slot.innerHTML = result ? market.files(result, d.item.fullName) :
+      '<h3>最新发布</h3><p>该仓库暂无公开的正式发布版本。</p>' + ext(href(d.item) + '/releases', '查看发布页');
   } catch (error) {
     if (detail === d) slot.innerHTML = `<div class="section-head"><h3>最新发布</h3>${button('release', '重试', 'link')}</div>
       <p>${esc(error.message)} ${ext(href(d.item) + '/releases', '打开发布页' + svg('ArrowUpRight', 14))}</p>`;
   }
 }
-function openDetail(item) {
+function openDetail(item, quick = false) {
   if (!item) return;
   const key = keyOf(item);
   recent.delete(key);
@@ -455,15 +478,27 @@ function openDetail(item) {
   save('recent', Array.from(recent));
   detail = { item, original: !prefs.chinese };
   const [owner, repo] = item.fullName.split('/');
+  const app = storeByKey.get(key);
+  if (quick) {
+    showSheet('acquire', `<div class="detail-head">${art(item, true)}
+      <div><small>${esc(item.fullName)}</small><h2 id="sheet-title">${esc(item.name || repo)}</h2></div></div>
+      <section id="release"></section>`);
+    release(true);
+    return;
+  }
+  const metrics = app ? `<div class="metrics"><div><small>平台</small><b>Windows</b></div>
+    <div><small>分类</small><b>${esc(app.category)}</b></div>
+    <div><small>许可</small><b>${esc(app.license)}</b></div></div>` :
+    `<div class="metrics"><div><small>星标</small><b>${item.stars?.toLocaleString() ?? '—'}</b></div>
+      <div><small>Fork</small><b>${item.forks?.toLocaleString() ?? '—'}</b></div>
+      <div><small>主要语言</small><b>${esc(item.language || '—')}</b></div>
+      ${item.updatedAt ? `<div><small>最近更新</small><b>${new Date(item.updatedAt).toLocaleDateString('zh-CN')}</b></div>` : ''}</div>`;
   showSheet('detail', `<div class="detail-head">${art(item, true)}
-    <div><small>${esc(owner)}</small><h2 id="sheet-title">${esc(repo)}</h2>
+    <div><small>${esc(owner)}</small><h2 id="sheet-title">${esc(app?.name || repo)}</h2>
     <div class="buttons">${ext(href(item), '在 GitHub 中打开' + svg('ArrowUpRight', 15), 'pill blue')}
       <div class="detail-save">${bookmark(item)}</div>
       ${button('copy', svg('Copy', 16), 'icon', '复制项目链接')}</div></div></div>
-    <div class="metrics"><div><small>星标</small><b>${item.stars.toLocaleString()}</b></div>
-      <div><small>Fork</small><b>${item.forks?.toLocaleString() ?? '—'}</b></div>
-      <div><small>主要语言</small><b>${esc(item.language || '—')}</b></div>
-      ${item.updatedAt ? `<div><small>最近更新</small><b>${new Date(item.updatedAt).toLocaleDateString('zh-CN')}</b></div>` : ''}</div>
+    ${metrics}
     <section id="about"></section>
     <div class="tags">${item.topics.slice(0, 6).map(topic => button('topic', esc(topic), 'tag', '', `data-key="${esc(topic)}"`)).join('')}</div>
     <section id="release"></section>`);
@@ -514,6 +549,8 @@ function settings() {
         `<option value="${id}" ${prefs.theme === id ? 'selected' : ''}>${name}</option>`).join('')}</select></label>
     ${toggle('chinese', '优先显示中文简介')}
     ${toggle('sync', '浏览时自动更新榜单')}
+    ${api.networkConfig ? '<div class="setting">网络与账号' + button('network', '代理、诊断与 GitHub 登录' + svg('ChevronRight', 14), 'link') + '</div>' : ''}
+    <p>商店和开源平替来自内置目录。进入更新中心时会在本机识别受支持的应用，主动检查时只向 GitHub 查询对应仓库的公开版本。不会自动安装应用。</p>
     <p>优先使用社区中文简介和内置译文。手动翻译时，仅将所选项目的公开简介发送至 MyMemory。译文、收藏和最近浏览记录保存在本机。</p>
     <h3>数据来源</h3>
     ${boards.map(b => `<div class="board-date"><b>${boardName(b.id)}</b>${sourceInfo(b)}</div>`).join('')}
@@ -557,7 +594,7 @@ const actions = {
   close: () => dialog.close(),
   bookmark: btn => toggleSaved(btn.dataset.key),
   original: () => { detail.original = !detail.original; aboutText(); },
-  translate: translateCurrent, release,
+  translate: translateCurrent, release: () => release(true),
   copy: async () => {
     try { await navigator.clipboard.writeText(href(detail.item)); notify('项目链接已复制'); }
     catch { notify('复制失败，请检查剪贴板权限。'); }
@@ -569,9 +606,12 @@ const actions = {
   remote: () => githubSearch(), more: () => githubSearch(true),
   reset: () => { resetFilters(); render(); }
 };
-document.addEventListener('click', event => {
+document.addEventListener('click', async event => {
   const btn = event.target.closest('button[data-do]');
-  if (btn) actions[btn.dataset.do]?.(btn);
+  if (btn) {
+    try { await actions[btn.dataset.do]?.(btn); }
+    catch (error) { notify(error.message); }
+  }
   if (event.target === dialog) {
     const rect = dialog.getBoundingClientRect();
     if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
@@ -597,11 +637,16 @@ document.addEventListener('error', e => {
 document.addEventListener('keydown', e => {
   if (e.isComposing || dialog.open) return;
   if (e.ctrlKey && ['k', 'f'].includes(e.key.toLowerCase())) { e.preventDefault(); input.select(); input.focus(); }
-  if (e.ctrlKey && e.key.toLowerCase() === 'r') { e.preventDefault(); sync(period, true); }
+  if (e.ctrlKey && e.key.toLowerCase() === 'r') {
+    e.preventDefault();
+    if (current().view === 'updates') market.actions['check-all']();
+    else if (!marketViews.includes(current().view)) sync(period, true);
+  }
   if (e.altKey && e.key === 'ArrowLeft') { e.preventDefault(); move(-1); }
   if (e.altKey && e.key === 'ArrowRight') { e.preventDefault(); move(1); }
   if (e.key === 'Escape') {
     if (document.body.classList.contains('menu')) document.body.classList.remove('menu');
+    else if (scoped() && current().q) { e.preventDefault(); input.value = ''; localSearch(); }
     else if (current().view === 'search') { e.preventDefault(); move(-1); input.blur(); }
     else input.blur();
   }
@@ -613,9 +658,20 @@ $('#glass').innerHTML = svg('Search', 16);
 $('#search button').innerHTML = svg('X', 14);
 try {
   theme();
-  ({ boards, picks, homepage, version } = await api.snapshot());
-  catalog = mergeProjects(boards, picks);
+  ({ boards, picks, homepage, version, apps, arch } = await api.snapshot());
+  apps = storeApps(apps, picks);
+  storeByKey = new Map(apps.map(app => [keyOf(app), app]));
+  market = createMarket({ api, apps, arch, homepage, esc, button, go, ext, svg, busy, empty, art, summary,
+    notify, time, current, remember: item => visible.set(keyOf(item), item), openDetail, showSheet,
+    navigateTo: (view, replace) => navigate(state(view), replace), render, sidebar,
+    refreshDetail: key => { if (detail && key === keyOf(detail.item)) release(); }
+  });
+  Object.assign(actions, market.actions);
+  Object.assign(actions, networkActions({ api, esc, svg, button, showSheet, settings, notify, busy, dialog }));
+  rebuildCatalog();
   render();
+  market.init().catch(e => notify(e.message));
+  if (window.migrationWarning) notify(window.migrationWarning);
   autoSync();
 } catch (error) {
   page.innerHTML = empty('CircleAlert', '无法打开项目库', error.message);

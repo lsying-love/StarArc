@@ -33,6 +33,9 @@ const names = [
   'CloudOff', 'LoaderCircle', 'FolderOpen', 'Clock3', 'PanelLeft', 'Sun', 'Moon',
   'Laptop', 'ListFilter', 'ArrowUpDown', 'Trophy', 'List', 'Package', 'SquareArrowOutUpRight',
   'Menu', 'Tags', 'CloudCheck', 'HardDrive', 'Download', 'Trash2', 'CheckCheck',
+  'ShoppingBag', 'ArrowLeftRight', 'CircleArrowDown', 'CircleFadingArrowUp', 'Plus',
+  'FolderDown', 'BadgeCheck', 'CircleCheck', 'FileArchive', 'CircleStop', 'Pencil',
+  'Monitor', 'Info', 'CloudDownload', 'Boxes', 'ScanLine', 'Ellipsis',
 ];
 const glyphs = Object.fromEntries(names.map(name => {
   if (!lucide[name]) throw new Error('Missing icon ' + name);

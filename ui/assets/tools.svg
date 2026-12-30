@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 245" fill="none">
+  <defs>
+    <linearGradient id="rim" x2=".1" y2="1">
+      <stop stop-color="#ffffff"/><stop offset=".77" stop-color="#ebeaff"/><stop offset=".89" stop-color="#c4c0ed"/><stop offset="1" stop-color="#8d84ce"/>
+    </linearGradient>
+    <linearGradient id="blue" x2=".7" y2="1"><stop stop-color="#88b5ff"/><stop offset="1" stop-color="#3451d7"/></linearGradient>
+    <linearGradient id="a" x2="1" y2="1"><stop stop-color="#ffb448"/><stop offset="1" stop-color="#ff536f"/></linearGradient>
+    <linearGradient id="b" x2="1" y2="1"><stop stop-color="#dda1ff"/><stop offset="1" stop-color="#7443cc"/></linearGradient>
+    <filter id="shade" x="-65%" y="-60%" width="230%" height="250%">
+      <feDropShadow dx="0" dy="12" stdDeviation="9" flood-color="#473099" flood-opacity=".25"/>
+    </filter>
+  </defs>
+  <g opacity=".6" stroke="white" transform="rotate(22 165 140)">
+    <rect x="69" y="20" width="201" height="201" rx="50"/><rect x="44" y="-5" width="251" height="251" rx="68"/>
+    <rect x="19" y="-30" width="301" height="301" rx="88"/>
+  </g>
+  <g transform="translate(85 43) rotate(13 90 66)" filter="url(#shade)">
+    <rect y="4" width="174" height="140" rx="21" fill="url(#rim)" stroke="#a499da"/>
+    <rect width="174" height="138" rx="21" fill="#fcfbff" stroke="white" stroke-width="3"/>
+    <g fill="#c6c0e1"><circle cx="18" cy="17" r="4"/><circle cx="31" cy="17" r="4"/><circle cx="44" cy="17" r="4"/></g>
+    <rect x="10" y="30" width="81" height="97" rx="10" fill="url(#blue)"/>
+    <rect x="97" y="30" width="67" height="45" rx="10" fill="url(#a)"/>
+    <rect x="97" y="81" width="67" height="46" rx="10" fill="url(#b)"/>
+    <g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M44 77h14m-7-7v14"/><path d="M124 52h13m-6.5-6v12"/></g>
+  </g>
+  <g transform="translate(39 105) rotate(-18 42 42)" filter="url(#shade)">
+    <rect y="4" width="82" height="84" rx="23" fill="url(#rim)" stroke="#8b7bc9"/>
+    <rect width="82" height="82" rx="22" fill="#fff"/>
+    <path d="M41 41V10a31 31 0 0 1 27 15z" fill="#ff595f"/><path d="m41 41 27-16a31 31 0 0 1 0 32z" fill="#ffae36"/>
+    <path d="m41 41 27 16a31 31 0 0 1-27 15z" fill="#ffdb42"/><path d="M41 41v31a31 31 0 0 1-27-15z" fill="#26c495"/>
+    <path d="M41 41 14 57a31 31 0 0 1 0-32z" fill="#309afc"/><path d="M41 41 14 25a31 31 0 0 1 27-15z" fill="#9653fa"/>
+    <circle cx="41" cy="41" r="12" fill="white"/>
+  </g>
+  <g transform="translate(176 132) rotate(-12 48 45)" filter="url(#shade)">
+    <path d="M15 14v64l18-16 12 27 15-6-12-28 23-1Z" stroke="#41367c" stroke-width="8" stroke-linejoin="round" fill="#41367c"/>
+    <path d="M15 6v64l18-16 12 27 15-6-12-28 23-1Z" stroke="white" stroke-width="6" stroke-linejoin="round" fill="#181739"/>
+  </g>
+</svg>

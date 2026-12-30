@@ -4,13 +4,17 @@ const { app, BrowserWindow, ipcMain, shell, nativeTheme, session, screen, Menu }
 const path = require('node:path');
 const { pathToFileURL } = require('node:url');
 const { createLibrary, localize } = require('./lib/library.cjs');
-const { latestRelease, searchRepos } = require('./lib/github.cjs');
+const { searchRepos } = require('./lib/github.cjs');
+const { createDownloads } = require('./lib/downloads.cjs');
+const { createUpdates } = require('./lib/updates.cjs');
+const { createReleases } = require('./lib/releases.cjs');
+const apps = require('./data/store.json');
 const { translate } = require('./lib/translate.cjs');
 const { canOpen } = require('./lib/links.cjs');
 const { homepage, version } = require('./package.json');
 
 const entry = path.join(__dirname, 'ui/index.html');
-let win;
+let win, downloads;
 function overlay() {
   return { color: '#00000000', symbolColor: nativeTheme.shouldUseDarkColors ? '#f4f4f5' : '#49494f', height: 42 };
 }
@@ -26,8 +30,28 @@ function handle(channel, handler) {
 }
 
 function register() {
-  const library = createLibrary(path.join(app.getPath('userData'), 'boards'));
-  handle('snapshot', () => ({ ...library.snapshot(), homepage, version }));
+  const dataRoot = app.getPath('userData');
+  const library = createLibrary(path.join(dataRoot, 'boards'));
+  const arch = /arm64|aarch64/i.test(require('node:os').machine()) ? 'arm64' : process.arch;
+  downloads = createDownloads({
+    getRelease: name => latestRelease(name),
+    folder: path.join(app.getPath('downloads'), 'StarArc'),
+    historyFile: path.join(dataRoot, 'downloads.json'),
+    notify: task => {
+      if (win && !win.isDestroyed() && !win.webContents.isDestroyed()) win.webContents.send('download-progress', task);
+    }
+  });
+  const latestRelease = createReleases((name, result) => downloads.rememberRelease(name, result));
+  const updates = createUpdates({ file: path.join(dataRoot, 'updates.json'), apps, version, latestRelease });
+  handle('snapshot', () => ({ ...library.snapshot(), homepage, version, arch, apps }));
+  handle('downloads', () => downloads.list());
+  handle('download', (name, tag, file) => downloads.start(name, tag, file));
+  handle('cancelDownload', id => downloads.cancel(id));
+  handle('revealDownload', async id => shell.showItemInFolder(await downloads.reveal(id)));
+  handle('installed', () => updates.list());
+  handle('checkUpdates', name => updates.check(name));
+  handle('trackVersion', (name, local) => updates.track(name, local));
+  handle('untrackVersion', name => updates.untrack(name));
   handle('refresh', id => library.refresh(id));
   handle('search', async (query, page) => {
     if (typeof query !== 'string' || query.length > 256) throw new Error('请输入 256 个字符以内的关键词。');
@@ -82,4 +106,12 @@ else {
     createWindow();
   });
   app.on('window-all-closed', () => app.quit());
+  let closing = false, flushed = false;
+  app.on('before-quit', event => {
+    if (!downloads || flushed) return;
+    event.preventDefault();
+    if (closing) return;
+    closing = true;
+    downloads.shutdown().catch(() => {}).finally(() => { flushed = true; app.quit(); });
+  });
 }

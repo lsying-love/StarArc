@@ -1,0 +1,40 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "StarArc",
+  "version": "1.2.0",
+  "identifier": "com.stararc.desktop",
+  "build": { "frontendDist": "../ui" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [{
+      "title": "StarArc 星屿",
+      "label": "main", "create": false,
+      "width": 1320, "height": 880, "minWidth": 370, "minHeight": 510,
+      "center": true, "visible": false, "decorations": false,
+      "dragDropEnabled": false, "shadow": true, "backgroundColor": "#ffffff"
+    }],
+    "security": {
+      "capabilities": [
+        {
+          "identifier": "main-only",
+          "windows": ["main"],
+          "permissions": [
+            "core:event:allow-listen", "core:event:allow-unlisten",
+            "core:window:allow-start-dragging", "core:window:allow-minimize",
+            "core:window:allow-toggle-maximize", "core:window:allow-is-maximized",
+            "core:window:allow-close"
+          ]
+        }
+      ]
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["../ui/assets/stararc.ico"],
+    "windows": {
+      "webviewInstallMode": { "type": "downloadBootstrapper" },
+      "nsis": { "languages": ["SimpChinese", "English"], "installMode": "currentUser", "compression": "lzma" }
+    }
+  }
+}

@@ -3,10 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://avatars.githubusercontent.com; script-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self' ipc: http://ipc.localhost https://ipc.localhost; img-src 'self' https://avatars.githubusercontent.com; script-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="referrer" content="no-referrer">
   <title>StarArc 星屿</title>
   <link rel="stylesheet" href="./app.css">
+  <link rel="stylesheet" href="./market.css">
+  <link rel="stylesheet" href="./desktop.css">
   <script type="module" src="./app.mjs"></script>
 </head>
 <body>

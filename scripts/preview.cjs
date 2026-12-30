@@ -1,12 +1,13 @@
 const { _electron: electron } = require('playwright-core');
 const path = require('node:path');
 const fs = require('node:fs');
+const { version } = require('../package.json');
 const dir = path.resolve('.tmp');
 fs.mkdirSync(dir, {recursive:true});
 (async () => {
   const profile = fs.mkdtempSync(path.join(dir,'preview-'));
   const app = await electron.launch({
-    executablePath:path.resolve('dist/StarArc-win32-x64/StarArc.exe'),
+    executablePath:path.resolve('dist/release-v' + version + '/StarArc-win32-x64/StarArc.exe'),
     args:['--user-data-dir=' + profile, '--lang=zh-CN'],
     timeout:20000
   });
