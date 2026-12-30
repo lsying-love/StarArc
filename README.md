@@ -1,7 +1,8 @@
-<h1 align="center"><img src="ui/assets/mark.svg" width="38" height="38" alt=""> StarArc 星屿</h1>
+<h1 align="center">
+  <img src="docs/stararc-cover.png" width="640" alt="StarArc 星屿 · 发现 GitHub 好项目，找到开源平替">
+</h1>
 
-<p align="center"><strong>在 Windows 上用中文逛 GitHub，找到下一款好用的开源软件。</strong></p>
-<p align="center">看热门项目，找开源平替，下载合适的 Windows 版本，随时检查更新。</p>
+<p align="center">在 Windows 上用中文逛 GitHub，浏览热门榜单，下载开源应用，随时检查更新。</p>
 
 <p align="center">
   <a href="https://github.com/lsying-love/StarArc/releases/download/v1.2.0/StarArc-1.2.0-win-x64-setup.exe"><img src="docs/download-setup.svg" width="47%" alt="下载 Windows x64 安装版 · EXE · 6.64 MiB"></a>
