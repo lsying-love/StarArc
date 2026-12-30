@@ -1,0 +1,26 @@
+{
+  "name": "stararc",
+  "productName": "StarArc",
+  "version": "1.0.2",
+  "homepage": "https://github.com/lsying-love/StarArc",
+  "repository": "github:lsying-love/StarArc",
+  "description": "星屿 · GitHub 中文项目发现与收藏",
+  "private": true,
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/*.test.cjs",
+    "smoke": "node scripts/smoke.cjs",
+    "assets": "node scripts/assets.cjs",
+    "build": "node scripts/build.mjs",
+    "boards": "node scripts/update-boards.cjs"
+  },
+  "devDependencies": {
+    "@electron/asar": "4.3.4",
+    "@resvg/resvg-js": "2.6.2",
+    "electron": "45.8.2",
+    "lucide": "1.96.0",
+    "playwright-core": "1.66.1",
+    "resedit": "3.1.1"
+  }
+}

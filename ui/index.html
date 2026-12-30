@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://avatars.githubusercontent.com; script-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>StarArc 星屿</title>
+  <link rel="stylesheet" href="./app.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <button id="curtain" data-do="menu" aria-label="收起侧栏" tabindex="-1"></button>
+  <aside id="rail" aria-label="侧边栏"></aside>
+  <main>
+    <header id="toolbar">
+      <div id="navbuttons"></div>
+      <form id="search" role="search">
+        <span id="glass"></span>
+        <input type="search" autocomplete="off" aria-label="搜索 GitHub 项目" placeholder="搜索项目、作者或关键词" maxlength="256">
+        <kbd>Ctrl K</kbd>
+        <button type="button" data-do="clear" title="清空搜索" aria-label="清空搜索"></button>
+      </form>
+      <div id="actions"></div>
+    </header>
+    <div id="scroll" tabindex="-1"><div id="page" aria-live="polite"></div></div>
+  </main>
+  <dialog id="sheet"></dialog>
+  <div id="notice" role="status" popover="manual"></div>
+</body>
+</html>

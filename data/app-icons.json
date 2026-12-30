@@ -1,0 +1,58 @@
+{
+  "microsoft/powertoys": {
+    "file": "powertoys.png",
+    "url": "https://raw.githubusercontent.com/microsoft/PowerToys/2497df127931d6b9a668f0107304669b0e257580/doc/images/icons/PowerToys%20icon/PNG/PowerToysAppList.targetsize-256.png"
+  },
+  "localsend/localsend": {
+    "file": "localsend.png",
+    "url": "https://raw.githubusercontent.com/localsend/localsend/0ec50e5829e8cdb3e8b53379b25edccbdb42f47d/app/assets/img/logo-256.png"
+  },
+  "microsoft/vscode": {
+    "file": "vscode.png",
+    "url": "https://code.visualstudio.com/assets/apple-touch-icon.png"
+  },
+  "rustdesk/rustdesk": {
+    "file": "rustdesk.png",
+    "url": "https://raw.githubusercontent.com/rustdesk/rustdesk/3d0d3fe01808a65e66735f472365967d047827c7/res/icon.png"
+  },
+  "sharex/sharex": {
+    "file": "sharex.png",
+    "url": "https://raw.githubusercontent.com/ShareX/ShareX/f37106affc5753ffee424b78fdd45c4a698e9bd4/ShareX.Setup/MicrosoftStore/Assets/Square44x44Logo.altform-unplated_targetsize-256.png"
+  },
+  "ollama/ollama": {
+    "file": "ollama.png",
+    "url": "https://ollama.com/public/android-chrome-icon-192x192.png"
+  },
+  "microsoft/terminal": {
+    "file": "terminal.png",
+    "url": "https://raw.githubusercontent.com/microsoft/terminal/105bb39c99541ebe0e3a52ba4e8815b6d2bac2b9/res/terminal/images/StoreLogo.scale-400.png"
+  },
+  "komi-store/komi-store": {
+    "file": "komi-store.png",
+    "url": "https://raw.githubusercontent.com/komi-store/komi-store/2870275f5f8b134035e01f9a43738dbe7f14ca57/media-resources/app_icon.png"
+  },
+  "cherryhq/cherry-studio": {
+    "file": "cherry-studio.png",
+    "url": "https://raw.githubusercontent.com/CherryHQ/cherry-studio/7855f31df9675c868b40acb183b352a0835ac2b8/build/icon.png"
+  },
+  "molunerfinn/picgo": {
+    "file": "picgo.png",
+    "url": "https://raw.githubusercontent.com/Molunerfinn/PicGo/cca0abea616c201ca37af6d5789b65ba85b01166/public/squareLogo.png"
+  },
+  "ventoy/ventoy": {
+    "file": "ventoy.png",
+    "url": "https://raw.githubusercontent.com/ventoy/Ventoy/a54d7d296a4045dc019fee477dcf33eaa97ac7ef/ICON/logo_256.png"
+  },
+  "upscayl/upscayl": {
+    "file": "upscayl.png",
+    "url": "https://raw.githubusercontent.com/upscayl/upscayl/a00d55fee90e0f9435d5eaa86e76700df8199af8/build/icon.png"
+  },
+  "zhayujie/cowagent": {
+    "file": "cowagent.png",
+    "url": "https://raw.githubusercontent.com/zhayujie/CowAgent/a4fd7da5c0404a7b29833c72e18bcb1b06a3abac/desktop/resources/icon.png"
+  },
+  "521xueweihan/hellogithub": {
+    "file": "hellogithub.png",
+    "url": "https://hellogithub.com/favicon/android-icon-192x192.png"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "id": "weekly",
+  "fetchedAt": "2026-12-29T17:28:08.815Z",
+  "source": "GitHub Trending",
+  "url": "https://github.com/trending?spoken_language_code=zh&since=weekly",
+  "sourceUrls": [
+    "https://github.com/trending?spoken_language_code=zh&since=weekly"
+  ],
+  "items": [
+    {
+      "fullName": "sngyai/Sequoia-X",
+      "description": "A股自动选股系统 — 多种技术形态自动扫描，收盘后自动运行并推送飞书",
+      "zh": "",
+      "language": "Python",
+      "stars": 9666,
+      "forks": 1844,
+      "gain": 281,
+      "topics": []
+    },
+    {
+      "fullName": "521xueweihan/HelloGitHub",
+      "description": "分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
+      "zh": "",
+      "language": "Python",
+      "stars": 199339,
+      "forks": 13635,
+      "gain": 2310,
+      "topics": []
+    },
+    {
+      "fullName": "ruanyf/weekly",
+      "description": "科技爱好者周刊，每周五发布",
+      "zh": "",
+      "language": "",
+      "stars": 111741,
+      "forks": 4644,
+      "gain": 902,
+      "topics": []
+    },
+    {
+      "fullName": "maotoumao/MusicFree",
+      "description": "插件化、定制化、无广告的免费音乐播放器",
+      "zh": "",
+      "language": "TypeScript",
+      "stars": 30725,
+      "forks": 2176,
+      "gain": 585,
+      "topics": []
+    },
+    {
+      "fullName": "zhayujie/CowAgent",
+      "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
+      "zh": "",
+      "language": "Python",
+      "stars": 48585,
+      "forks": 10524,
+      "gain": 142,
+      "topics": []
+    },
+    {
+      "fullName": "immersive-translate/immersive-translate",
+      "description": "沉浸式双语网页翻译扩展 , 支持输入框翻译， 鼠标悬停翻译， PDF, Epub, 字幕文件, TXT 文件翻译 - Immersive Dual Web Page Translation Extension",
+      "zh": "",
+      "language": "",
+      "stars": 20338,
+      "forks": 1196,
+      "gain": 219,
+      "topics": []
+    },
+    {
+      "fullName": "AstrBotDevs/AstrBot",
+      "description": "在聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
+      "zh": "",
+      "language": "Python",
+      "stars": 48981,
+      "forks": 3920,
+      "gain": 328,
+      "topics": []
+    },
+    {
+      "fullName": "coolsnowwolf/lede",
+      "description": "Lean's LEDE source",
+      "zh": "",
+      "language": "C",
+      "stars": 31630,
+      "forks": 18882,
+      "gain": 22,
+      "topics": []
+    },
+    {
+      "fullName": "wangrongding/wechat-bot",
+      "description": "🤖 Multi-platform IM AI Agent for Telegram, WhatsApp, Lark, and WeChat. Connects ChatGPT / Claude / Kimi / DeepSeek / Ollama / Pi for auto-replies, community analysis, contact management, and inactive-friend detection.",
+      "zh": "",
+      "language": "JavaScript",
+      "stars": 11803,
+      "forks": 1336,
+      "gain": 168,
+      "topics": []
+    },
+    {
+      "fullName": "hugo2046/QuantsPlaybook",
+      "description": "量化研究-券商金工研报复现",
+      "zh": "",
+      "language": "Jupyter Notebook",
+      "stars": 7123,
+      "forks": 1576,
+      "gain": 81,
+      "topics": []
+    },
+    {
+      "fullName": "521xueweihan/GitHub520",
+      "description": "😘 让你“爱”上 GitHub，解决访问时图裂、加载慢的问题。（无需安装）",
+      "zh": "",
+      "language": "Python",
+      "stars": 30899,
+      "forks": 2793,
+      "gain": 163,
+      "topics": []
+    },
+    {
+      "fullName": "RapidAI/RapidOCR",
+      "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
+      "zh": "",
+      "language": "Python",
+      "stars": 8952,
+      "forks": 819,
+      "gain": 74,
+      "topics": []
+    },
+    {
+      "fullName": "zizifn/edgetunnel",
+      "description": "Running V2ray inside edge/serverless runtime",
+      "zh": "",
+      "language": "JavaScript",
+      "stars": 9417,
+      "forks": 53796,
+      "gain": 34,
+      "topics": []
+    },
+    {
+      "fullName": "ScottSloan/Bili23-Downloader",
+      "description": "开源、免费、跨平台的 B 站视频下载工具，支持多线程加速、音视频分离、弹幕元数据获取、自定义命名与分类等功能。Open Source, Free, Cross-Platform Bilibili Video Downloader.",
+      "zh": "",
+      "language": "Python",
+      "stars": 10433,
+      "forks": 743,
+      "gain": 281,
+      "topics": []
+    },
+    {
+      "fullName": "YunaiV/ruoyi-vue-pro",
+      "description": "🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！",
+      "zh": "",
+      "language": "Java",
+      "stars": 41216,
+      "forks": 8795,
+      "gain": 119,
+      "topics": []
+    },
+    {
+      "fullName": "JoeanAmier/TikTokDownloader",
+      "description": "抖音 / TikTok 平台作品下载/数据采集工具",
+      "zh": "",
+      "language": "JavaScript",
+      "stars": 18430,
+      "forks": 2945,
+      "gain": 178,
+      "topics": []
+    },
+    {
+      "fullName": "lss233/kirara-ai",
+      "description": "🤖 可 DIY 的 多模态 AI 聊天机器人 | 🚀 快速接入 微信、 QQ、Telegram、等聊天平台 | 🦈支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI | 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话 |",
+      "zh": "",
+      "language": "Python",
+      "stars": 19824,
+      "forks": 1868,
+      "gain": 141,
+      "topics": []
+    },
+    {
+      "fullName": "jeecgboot/JeecgBoot",
+      "description": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型",
+      "zh": "",
+      "language": "Java",
+      "stars": 48927,
+      "forks": 16209,
+      "gain": 68,
+      "topics": []
+    },
+    {
+      "fullName": "Moriafly/SaltPlayerSource",
+      "description": "A multi-platform local music player in continuous development since 2020, serving over one million users. This repository is used for issue tracking and official Android package releases.",
+      "zh": "",
+      "language": "",
+      "stars": 7954,
+      "forks": 236,
+      "gain": 83,
+      "topics": []
+    },
+    {
+      "fullName": "ProletRevDicta/Prolet",
+      "description": "Historical documents (in Chinese) about the GPCR (Thanks Comrade RC MR HR etc.)",
+      "zh": "",
+      "language": "HTML",
+      "stars": 2036,
+      "forks": 505,
+      "gain": 45,
+      "topics": []
+    },
+    {
+      "fullName": "layui/layui",
+      "description": "一套遵循浏览器原生态开发模式的 Web UI 组件库。",
+      "zh": "",
+      "language": "JavaScript",
+      "stars": 30610,
+      "forks": 7316,
+      "gain": 14,
+      "topics": []
+    },
+    {
+      "fullName": "PaddlePaddle/Paddle-Lite",
+      "description": "PaddlePaddle High Performance Deep Learning Inference Engine for Mobile and Edge (飞桨高性能深度学习端侧推理引擎）",
+      "zh": "",
+      "language": "C++",
+      "stars": 7294,
+      "forks": 1618,
+      "gain": 1,
+      "topics": []
+    }
+  ]
+}

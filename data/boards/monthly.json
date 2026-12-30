@@ -1,0 +1,211 @@
+{
+  "id": "monthly",
+  "fetchedAt": "2026-12-29T17:28:11.723Z",
+  "source": "GitHub Trending",
+  "url": "https://github.com/trending?spoken_language_code=zh&since=monthly",
+  "sourceUrls": [
+    "https://github.com/trending?spoken_language_code=zh&since=monthly"
+  ],
+  "items": [
+    {
+      "fullName": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "zh": "",
+      "language": "Python",
+      "stars": 27867,
+      "forks": 2626,
+      "gain": 8515,
+      "topics": []
+    },
+    {
+      "fullName": "maotoumao/MusicFree",
+      "description": "插件化、定制化、无广告的免费音乐播放器",
+      "zh": "",
+      "language": "TypeScript",
+      "stars": 30725,
+      "forks": 2176,
+      "gain": 1910,
+      "topics": []
+    },
+    {
+      "fullName": "521xueweihan/GitHub520",
+      "description": "😘 让你“爱”上 GitHub，解决访问时图裂、加载慢的问题。（无需安装）",
+      "zh": "",
+      "language": "Python",
+      "stars": 30899,
+      "forks": 2793,
+      "gain": 592,
+      "topics": []
+    },
+    {
+      "fullName": "521xueweihan/HelloGitHub",
+      "description": "分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
+      "zh": "",
+      "language": "Python",
+      "stars": 199339,
+      "forks": 13635,
+      "gain": 7801,
+      "topics": []
+    },
+    {
+      "fullName": "xiaojieonly/Ehviewer_CN_SXJ",
+      "description": "ehviewer，用爱发电，快乐前行",
+      "zh": "",
+      "language": "C",
+      "stars": 31102,
+      "forks": 828,
+      "gain": 1451,
+      "topics": []
+    },
+    {
+      "fullName": "sngyai/Sequoia-X",
+      "description": "A股自动选股系统 — 多种技术形态自动扫描，收盘后自动运行并推送飞书",
+      "zh": "",
+      "language": "Python",
+      "stars": 9666,
+      "forks": 1844,
+      "gain": 785,
+      "topics": []
+    },
+    {
+      "fullName": "ruanyf/weekly",
+      "description": "科技爱好者周刊，每周五发布",
+      "zh": "",
+      "language": "",
+      "stars": 111741,
+      "forks": 4644,
+      "gain": 2970,
+      "topics": []
+    },
+    {
+      "fullName": "halo-dev/halo",
+      "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
+      "zh": "",
+      "language": "Java",
+      "stars": 40900,
+      "forks": 10302,
+      "gain": 551,
+      "topics": []
+    },
+    {
+      "fullName": "iDvel/rime-ice",
+      "description": "Rime 配置：雾凇拼音 | 长期维护的简体词库",
+      "zh": "",
+      "language": "Lua",
+      "stars": 20987,
+      "forks": 1234,
+      "gain": 639,
+      "topics": []
+    },
+    {
+      "fullName": "ScottSloan/Bili23-Downloader",
+      "description": "开源、免费、跨平台的 B 站视频下载工具，支持多线程加速、音视频分离、弹幕元数据获取、自定义命名与分类等功能。Open Source, Free, Cross-Platform Bilibili Video Downloader.",
+      "zh": "",
+      "language": "Python",
+      "stars": 10433,
+      "forks": 743,
+      "gain": 963,
+      "topics": []
+    },
+    {
+      "fullName": "HIllya51/LunaTranslator",
+      "description": "视觉小说翻译器 / Visual Novel Translator",
+      "zh": "",
+      "language": "C++",
+      "stars": 14934,
+      "forks": 1235,
+      "gain": 630,
+      "topics": []
+    },
+    {
+      "fullName": "YunaiV/ruoyi-vue-pro",
+      "description": "🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！",
+      "zh": "",
+      "language": "Java",
+      "stars": 41216,
+      "forks": 8795,
+      "gain": 595,
+      "topics": []
+    },
+    {
+      "fullName": "zhayujie/CowAgent",
+      "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
+      "zh": "",
+      "language": "Python",
+      "stars": 48585,
+      "forks": 10524,
+      "gain": 548,
+      "topics": []
+    },
+    {
+      "fullName": "lizhipay/acg-faka",
+      "description": "个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡",
+      "zh": "",
+      "language": "PHP",
+      "stars": 6222,
+      "forks": 1178,
+      "gain": 263,
+      "topics": []
+    },
+    {
+      "fullName": "aoaostar/legado",
+      "description": "阅读APP书源",
+      "zh": "",
+      "language": "HTML",
+      "stars": 8987,
+      "forks": 380,
+      "gain": 959,
+      "topics": []
+    },
+    {
+      "fullName": "wanglin2/mind-map",
+      "description": "SimpleMindMap（思绪思维导图）：一个强大的思维导图。A powerful mind map.",
+      "zh": "",
+      "language": "JavaScript",
+      "stars": 13349,
+      "forks": 1719,
+      "gain": 283,
+      "topics": []
+    },
+    {
+      "fullName": "immersive-translate/immersive-translate",
+      "description": "沉浸式双语网页翻译扩展 , 支持输入框翻译， 鼠标悬停翻译， PDF, Epub, 字幕文件, TXT 文件翻译 - Immersive Dual Web Page Translation Extension",
+      "zh": "",
+      "language": "",
+      "stars": 20338,
+      "forks": 1196,
+      "gain": 432,
+      "topics": []
+    },
+    {
+      "fullName": "jeequan/jeepay",
+      "description": "Jeepay是一套适合互联网企业使用的开源支付系统，支持多渠道服务商和普通商户模式。已对接微信支付，支付宝，云闪付官方接口，支持聚合码支付。",
+      "zh": "",
+      "language": "Java",
+      "stars": 6785,
+      "forks": 2083,
+      "gain": 226,
+      "topics": []
+    },
+    {
+      "fullName": "lss233/kirara-ai",
+      "description": "🤖 可 DIY 的 多模态 AI 聊天机器人 | 🚀 快速接入 微信、 QQ、Telegram、等聊天平台 | 🦈支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI | 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话 |",
+      "zh": "",
+      "language": "Python",
+      "stars": 19824,
+      "forks": 1868,
+      "gain": 542,
+      "topics": []
+    },
+    {
+      "fullName": "RapidAI/RapidOCR",
+      "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
+      "zh": "",
+      "language": "Python",
+      "stars": 8952,
+      "forks": 819,
+      "gain": 313,
+      "topics": []
+    }
+  ]
+}
